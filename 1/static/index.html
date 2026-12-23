@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бібліотека книг</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400;700&display=swap">
+  <link rel="stylesheet" href="/static/style.css?v=3">
+</head>
+<body>
+  <header>
+    <h1>Бібліотека книг</h1>
+    <form id="login">
+      <input name="username" placeholder="Логін" aria-label="Логін" required>
+      <input name="password" type="password" placeholder="Пароль" aria-label="Пароль" required>
+      <button>Увійти</button>
+    </form>
+    <div id="session" hidden>
+      <span id="who"></span>
+      <button id="add-author">Додати автора</button>
+      <button id="logout">Вийти</button>
+    </div>
+  </header>
+  <p id="message" role="status"></p>
+  <main id="authors"></main>
+  <dialog id="dialog">
+    <form id="editor">
+      <h2 id="editor-title"></h2>
+      <div id="fields"></div>
+      <p id="editor-error" role="alert"></p>
+      <button>Зберегти</button>
+      <button type="button" id="cancel">Скасувати</button>
+    </form>
+  </dialog>
+  <script src="/static/app.js?v=3"></script>
+</body>
+</html>
